@@ -1,0 +1,126 @@
+:root {
+  color-scheme: light;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #172033;
+  background: #f7f8fa;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.page {
+  width: min(100% - 2.5rem, 68rem);
+  margin-inline: auto;
+  padding-block: clamp(3.5rem, 9vw, 7rem) 2rem;
+}
+
+.intro {
+  max-width: 42rem;
+  margin-bottom: clamp(2.5rem, 6vw, 4rem);
+}
+
+.eyebrow {
+  margin: 0 0 0.8rem;
+  color: #4967c5;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.25rem, 6vw, 4rem);
+  letter-spacing: -0.055em;
+  line-height: 1.05;
+}
+
+.intro-copy {
+  max-width: 38rem;
+  margin: 1.25rem 0 0;
+  color: #5b6475;
+  font-size: clamp(1rem, 2vw, 1.125rem);
+  line-height: 1.7;
+}
+
+.icon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: 1rem;
+}
+
+.icon-card {
+  min-height: 12.5rem;
+  padding: 1.5rem;
+  background: #fff;
+  border: 1px solid #e6e9ef;
+  border-radius: 1rem;
+}
+
+.icon-wrap {
+  display: grid;
+  width: 3rem;
+  height: 3rem;
+  place-items: center;
+  color: #4967c5;
+  background: #eef2ff;
+  border-radius: 0.8rem;
+}
+
+.icon-wrap svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+}
+
+.icon-card h2 {
+  margin: 1.25rem 0 0.35rem;
+  font-size: 1rem;
+  letter-spacing: -0.01em;
+}
+
+.icon-card p {
+  margin: 0;
+  color: #697386;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.note {
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid #e1e5ec;
+  color: #697386;
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.note p {
+  margin: 0;
+}
+
+@media (max-width: 480px) {
+  .page {
+    width: min(100% - 2rem, 68rem);
+    padding-block-start: 3rem;
+  }
+
+  .icon-card {
+    min-height: auto;
+  }
+}
